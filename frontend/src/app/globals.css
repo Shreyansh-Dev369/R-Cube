@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #090A0D;
+  --foreground: #F2F4F8;
+  --surface-graphite: #0E1116;
+  --surface-charcoal: #141820;
+  --hairline: rgba(255, 255, 255, 0.09);
+  --hairline-subtle: rgba(255, 255, 255, 0.05);
+  --hairline-accent: rgba(200, 109, 81, 0.35);
+  --accent-copper: #C86D51;
+  --accent-copper-hover: #DE856A;
+  --accent-forest: #23493C;
+  --accent-forest-light: #2D5E4D;
+  --mineral-ivory: #F5F5F0;
+  --mineral-steel: #D8DCE3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Editorial Headline Typography */
+.font-editorial {
+  font-family: "Newsreader", "Charter", "Iowan Old Style", "Apple Garamond", "Baskerville", "Georgia", serif;
+  font-feature-settings: "liga" 1, "dlig" 1;
+}
+
+/* Architectural Hairline Borders */
+.hairline-b {
+  border-bottom: 1px solid var(--hairline);
+}
+.hairline-t {
+  border-top: 1px solid var(--hairline);
+}
+.hairline-r {
+  border-right: 1px solid var(--hairline);
+}
+.hairline-l {
+  border-left: 1px solid var(--hairline);
+}
+.hairline-all {
+  border: 1px solid var(--hairline);
+}
+
+/* Subtle Architectural Grid Pattern */
+.bg-grid-architectural {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-dot-matrix {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom Minimalist Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090A0D;
+}
+::-webkit-scrollbar-thumb {
+  background: #202632;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #364152;
+}
+
+/* Focus Visibility for Accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-copper);
+  outline-offset: 2px;
+}
