@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --warm-bg: #F3F0E8;
+  --warm-surface: #E9E5DA;
+  --warm-card: #FBFAF6;
+  --warm-deep: #E2DDD1;
+  --warm-text: #181B19;
+  --warm-muted: #6E706A;
+  --forest-green: #183D30;
+  --forest-hover: #235242;
+  --muted-copper: #D47C5C;
+  --muted-copper-hover: #E08B6D;
+  --dark-charcoal: #19211D;
+  --deep-cinematic: #131715;
+  --warm-border: #E2DDD1;
+  --dark-border: #33403A;
+  --hairline-light: rgba(24, 27, 25, 0.08);
+  --hairline-dark: rgba(243, 240, 232, 0.10);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-color: var(--warm-bg);
+  color: var(--warm-text);
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tabular Numerals for Prices, Weights, Quantities */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Architectural Hairlines */
+.hairline-b {
+  border-bottom: 1px solid var(--warm-border);
+}
+.hairline-t {
+  border-top: 1px solid var(--warm-border);
+}
+.hairline-dark-b {
+  border-bottom: 1px solid var(--dark-border);
+}
+.hairline-dark-t {
+  border-top: 1px solid var(--dark-border);
+}
+
+/* Subtle Architectural Grid Patterns */
+.bg-grid-warm {
+  background-image: 
+    linear-gradient(to right, rgba(24, 27, 25, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 27, 25, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-grid-dark {
+  background-image: 
+    linear-gradient(to right, rgba(243, 240, 232, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 240, 232, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Custom Minimalist Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F3F0E8;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2DDD1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D47C5C;
+}
+
+/* Focus Visibility for Accessibility */
+:focus-visible {
+  outline: 2px solid var(--muted-copper);
+  outline-offset: 2px;
+}
