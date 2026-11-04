@@ -4,11 +4,22 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { RCubeLogo } from "@/components/branding/RCubeLogo";
-import { ArrowRight, PlusCircle } from "lucide-react";
+import { ArrowRight, PlusCircle, ShieldCheck } from "lucide-react";
 
 export const Navigation: React.FC = () => {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  // Passive scroll listener for Apple-style header transformation
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 40);
+    };
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   // Close mobile drawer when route changes or ESC key pressed
   useEffect(() => {
@@ -50,30 +61,39 @@ export const Navigation: React.FC = () => {
     { label: "How it works", href: "/how-it-works" },
     { label: "For businesses", href: "/suppliers" },
     { label: "Buyer Procurement", href: "/buyers" },
+    { label: "Quality Standards", href: "/quality" },
+    { label: "Traceability Ledger", href: "/traceability" },
+    { label: "Logistics Fleet", href: "/logistics" },
     { label: "AI Vision Grading", href: "/ai-intelligence" },
-    { label: "Material Passport Ledger", href: "/traceability" },
     { label: "About R³", href: "/about" },
     { label: "Contact Enterprise", href: "/contact" },
   ];
 
+  // Header appearance: on home hero before scroll, use dark overlay; everywhere else use warm mineral ivory
+  const isDarkHero = pathname === "/" && !isScrolled;
+
   return (
     <>
       <header
-        className="fixed top-0 left-0 right-0 z-50 h-[72px] bg-[#101213]/92 backdrop-blur-md border-b border-[#303331]/80 shadow-[0_4px_24px_rgba(0,0,0,0.18)] flex items-center transition-all duration-300 select-none"
+        className={`fixed top-0 left-0 right-0 z-50 h-[72px] flex items-center transition-all duration-300 select-none ${
+          isDarkHero
+            ? "bg-[#131715]/85 backdrop-blur-md border-b border-white/10 text-white"
+            : "bg-[#F3F0E8]/92 backdrop-blur-md border-b border-[#E2DDD1] text-[#181B19] shadow-[0_2px_16px_rgba(24,27,25,0.03)]"
+        }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex items-center justify-between">
           
           {/* Left: Brand Identity */}
           <Link
             href="/"
-            className="flex items-center gap-3 group focus:outline-none focus-visible:ring-1 focus-visible:ring-[#C8785C] rounded"
+            className="flex items-center gap-3 group focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D47C5C] rounded"
             aria-label="R³ — R Cube Home"
           >
-            <RCubeLogo size="sm" />
+            <RCubeLogo size="sm" variant={isDarkHero ? "dark" : "light"} />
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-8 font-sans text-xs tracking-wider uppercase font-medium">
+          <nav className="hidden md:flex items-center gap-8 font-sans text-xs tracking-wider uppercase font-semibold">
             {primaryNavLinks.map((link) => {
               const isActive = pathname === link.href || (link.href === "/materials" && pathname.startsWith("/materials"));
               return (
@@ -81,14 +101,18 @@ export const Navigation: React.FC = () => {
                   key={link.href}
                   href={link.href}
                   className={`transition-all duration-200 py-1.5 relative ${
-                    isActive
-                      ? "text-white font-semibold"
-                      : "text-white/65 hover:text-white"
+                    isDarkHero
+                      ? isActive
+                        ? "text-white font-bold"
+                        : "text-white/70 hover:text-white"
+                      : isActive
+                        ? "text-[#181B19] font-bold"
+                        : "text-[#181B19]/70 hover:text-[#181B19]"
                   }`}
                 >
                   {link.label}
                   {isActive && (
-                    <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-[#C8785C] rounded-full" />
+                    <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-[#D47C5C] rounded-full" />
                   )}
                 </Link>
               );
@@ -99,50 +123,62 @@ export const Navigation: React.FC = () => {
           <div className="hidden sm:flex items-center gap-3">
             <Link
               href="/login"
-              className="font-mono text-xs text-white/70 hover:text-white px-3.5 py-1.5 rounded-full transition-colors font-medium"
+              className={`font-mono text-xs px-3.5 py-1.5 rounded-full transition-colors font-semibold ${
+                isDarkHero
+                  ? "text-white/75 hover:text-white"
+                  : "text-[#181B19]/75 hover:text-[#181B19]"
+              }`}
             >
               Sign in
             </Link>
 
             <Link
               href="/register"
-              className="font-mono text-xs font-semibold bg-[#C8785C] hover:bg-[#D6886D] text-white px-4 py-2 rounded-full transition-all duration-200 flex items-center gap-1.5 shadow-sm hover:shadow active:scale-95"
+              className="font-mono text-xs font-semibold bg-[#183D30] hover:bg-[#235242] text-white px-4 py-2 rounded-full transition-all duration-200 flex items-center gap-1.5 shadow-sm hover:shadow active:scale-[0.98] border border-[#183D30]"
             >
-              <PlusCircle className="w-3.5 h-3.5 text-white/90" />
+              <PlusCircle className="w-3.5 h-3.5 text-[#D47C5C]" />
               <span>List Materials</span>
             </Link>
           </div>
 
-          {/* Mobile Animated Hamburger Button */}
+          {/* Mobile Hamburger Button */}
           <div className="md:hidden flex items-center gap-2">
             <Link
               href="/marketplace"
-              className="font-mono text-[11px] bg-white/10 border border-white/15 text-white px-3 py-1 rounded-full font-medium"
+              className={`font-mono text-[11px] px-3 py-1 rounded-full font-semibold border ${
+                isDarkHero
+                  ? "bg-white/10 border-white/20 text-white"
+                  : "bg-[#FBFAF6] border-[#E2DDD1] text-[#181B19]"
+              }`}
             >
               Explore
             </Link>
             
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="relative w-9 h-9 flex items-center justify-center text-white focus:outline-none focus-visible:ring-1 focus-visible:ring-[#C8785C] rounded-full border border-[#303331] bg-[#171A1B]"
+              className={`relative w-9 h-9 flex items-center justify-center focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D47C5C] rounded-full border transition-colors ${
+                isDarkHero
+                  ? "border-white/20 bg-white/10 text-white"
+                  : "border-[#E2DDD1] bg-[#FBFAF6] text-[#181B19]"
+              }`}
               aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={mobileMenuOpen}
             >
               <div className="w-4 h-3.5 flex flex-col justify-between">
                 <span
-                  className={`w-full h-[1.5px] bg-white rounded-full transition-all duration-300 origin-center ${
-                    mobileMenuOpen ? "rotate-45 translate-y-[6px]" : ""
-                  }`}
+                  className={`w-full h-[1.5px] rounded-full transition-all duration-300 origin-center ${
+                    isDarkHero ? "bg-white" : "bg-[#181B19]"
+                  } ${mobileMenuOpen ? "rotate-45 translate-y-[6px]" : ""}`}
                 />
                 <span
-                  className={`w-full h-[1.5px] bg-white rounded-full transition-all duration-200 ${
-                    mobileMenuOpen ? "opacity-0" : "opacity-100"
-                  }`}
+                  className={`w-full h-[1.5px] rounded-full transition-all duration-200 ${
+                    isDarkHero ? "bg-white" : "bg-[#181B19]"
+                  } ${mobileMenuOpen ? "opacity-0" : "opacity-100"}`}
                 />
                 <span
-                  className={`w-full h-[1.5px] bg-white rounded-full transition-all duration-300 origin-center ${
-                    mobileMenuOpen ? "-rotate-45 -translate-y-[6px]" : ""
-                  }`}
+                  className={`w-full h-[1.5px] rounded-full transition-all duration-300 origin-center ${
+                    isDarkHero ? "bg-white" : "bg-[#181B19]"
+                  } ${mobileMenuOpen ? "-rotate-45 -translate-y-[6px]" : ""}`}
                 />
               </div>
             </button>
@@ -151,55 +187,64 @@ export const Navigation: React.FC = () => {
         </div>
       </header>
 
-      {/* Full-Screen Dark Mobile Navigation Layer */}
+      {/* Full-Screen Mobile Navigation Drawer */}
       {mobileMenuOpen && (
         <div
-          className="fixed inset-0 z-40 bg-[#101213]/98 backdrop-blur-2xl flex flex-col justify-between pt-24 pb-8 px-6 overflow-y-auto animate-in fade-in duration-200"
+          className="fixed inset-0 z-40 bg-[#F3F0E8]/98 backdrop-blur-2xl flex flex-col justify-between pt-24 pb-8 px-6 overflow-y-auto animate-in fade-in duration-200"
           style={{ paddingTop: "calc(5.5rem + env(safe-area-inset-top, 0px))" }}
         >
-          {/* Navigation Links with Generous Spacing */}
-          <div className="flex flex-col gap-5 max-w-sm mx-auto w-full">
-            <div className="font-mono text-[10px] text-[#C8785C] uppercase tracking-widest pb-1 border-b border-[#303331]">
-              NAVIGATION
+          {/* Navigation Links */}
+          <div className="flex flex-col gap-1">
+            <div className="font-mono text-[10px] tracking-widest uppercase text-[#6E706A] mb-3 pb-2 border-b border-[#E2DDD1] flex items-center justify-between">
+              <span>R³ Directory Index</span>
+              <span>2026/V1</span>
             </div>
-            
-            <div className="flex flex-col gap-3.5">
-              {extendedMobileLinks.map((link, idx) => (
+
+            {extendedMobileLinks.map((link) => {
+              const isActive = pathname === link.href;
+              return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="font-sans text-lg font-medium text-white/80 hover:text-white flex items-center justify-between py-1.5 transition-colors border-b border-white/5"
-                  style={{ animationDelay: `${idx * 40}ms` }}
+                  className={`text-xl font-display font-medium py-2.5 flex items-center justify-between border-b border-[#E2DDD1]/60 transition-colors ${
+                    isActive ? "text-[#D47C5C] font-semibold" : "text-[#181B19] hover:text-[#183D30]"
+                  }`}
                 >
                   <span>{link.label}</span>
-                  <ArrowRight className="w-4 h-4 text-white/30" />
+                  <ArrowRight className={`w-4 h-4 ${isActive ? "text-[#D47C5C]" : "text-[#A9AAA3]"}`} />
                 </Link>
-              ))}
-            </div>
+              );
+            })}
           </div>
 
-          {/* Bottom Primary Actions */}
-          <div className="max-w-sm mx-auto w-full pt-6 border-t border-[#303331] flex flex-col gap-3 font-mono text-xs">
+          {/* Mobile Bottom Conversion Block */}
+          <div className="pt-6 border-t border-[#E2DDD1] flex flex-col gap-3">
             <Link
               href="/register"
-              onClick={() => setMobileMenuOpen(false)}
-              className="w-full py-3.5 bg-[#C8785C] hover:bg-[#D6886D] text-white font-semibold rounded-full text-center flex items-center justify-center gap-2 shadow-lg"
+              className="w-full py-3.5 bg-[#183D30] text-white rounded-xl font-mono text-xs font-semibold uppercase tracking-wider text-center flex items-center justify-center gap-2 shadow-sm"
             >
-              <PlusCircle className="w-4 h-4" />
-              <span>List Materials</span>
+              <PlusCircle className="w-4 h-4 text-[#D47C5C]" />
+              <span>List Industrial Surplus</span>
             </Link>
 
-            <Link
-              href="/login"
-              onClick={() => setMobileMenuOpen(false)}
-              className="w-full py-3 bg-[#171A1B] border border-[#303331] text-white/90 hover:text-white rounded-full text-center"
-            >
-              Sign in
-            </Link>
+            <div className="flex items-center justify-between gap-3 pt-1">
+              <Link
+                href="/login"
+                className="flex-1 py-2.5 bg-[#FBFAF6] border border-[#E2DDD1] rounded-lg font-mono text-xs text-[#181B19] text-center font-medium"
+              >
+                Sign In
+              </Link>
+              <Link
+                href="/contact"
+                className="flex-1 py-2.5 bg-[#FBFAF6] border border-[#E2DDD1] rounded-lg font-mono text-xs text-[#181B19] text-center font-medium"
+              >
+                Enterprise Support
+              </Link>
+            </div>
 
-            <div className="text-center font-mono text-[10px] text-white/40 pt-2">
-              R³ CUBE · REDUCE · REUSE · RECYCLE
+            <div className="text-center font-mono text-[10px] text-[#6E706A] pt-2 flex items-center justify-center gap-2">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#183D30]" />
+              <span>Accredited Assays · 100% Escrow Custody</span>
             </div>
           </div>
         </div>

@@ -10,70 +10,70 @@ const config: Config = {
     extend: {
       colors: {
         warm: {
-          bg: "#EAE5D9",
-          surface: "#F3EFE6",
-          card: "#F8F5EE",
-          deep: "#DCD5C8",
-          text: "#191C1A",
-          muted: "#64665F",
-          border: "#D5CEC1",
+          bg: "#F3F0E8",         // Primary Warm Beige / Soft Ivory
+          surface: "#E9E5DA",    // Secondary Warm Stone / Light Sand
+          card: "#FBFAF6",       // Elevated Card Surface / Crisp Ivory
+          deep: "#E2DDD1",       // Architectural Border & Section Dividers
+          text: "#181B19",       // High-Contrast Deep Graphite
+          muted: "#6E706A",      // Muted Industrial Charcoal
+          border: "#E2DDD1",     // Clean Hairline Border
         },
         charcoal: {
-          950: "#101213",
-          900: "#171A1B",
-          850: "#1F2325",
-          800: "#282D2F",
-          border: "#303331",
+          950: "#131715",        // Deepest Obsidian Forest
+          900: "#19211D",        // Primary Forest Charcoal
+          850: "#212A26",        // Elevated Dark Card Surface
+          800: "#2B3631",        // Dark Border & Dividers
+          border: "#33403A",     // Dark Hairline Border
         },
         obsidian: {
-          950: "#101213",
-          900: "#171A1B",
-          850: "#1F2325",
-          800: "#282D2F",
-          700: "#363C3E",
-          600: "#495054",
-          500: "#64665F",
+          950: "#131715",
+          900: "#19211D",
+          850: "#212A26",
+          800: "#2B3631",
+          700: "#3D4B44",
+          600: "#53645B",
+          500: "#6E706A",
         },
         copper: {
-          DEFAULT: "#C8785C",
-          300: "#E69C84",
-          400: "#D6886D",
-          500: "#C8785C",
-          600: "#B5664C",
-          700: "#984F38",
-          light: "#F9ECE8",
+          DEFAULT: "#D47C5C",    // Muted Copper / Terracotta Accent
+          300: "#F0B5A0",
+          400: "#E3987E",
+          500: "#D47C5C",
+          600: "#BE6748",
+          700: "#A25235",
+          light: "#FDF5F2",
         },
         forest: {
-          DEFAULT: "#244637",
-          50: "#F0F5F2",
-          100: "#DDE7E1",
-          400: "#3D7863",
-          500: "#2D5E4D",
-          600: "#244637",
-          700: "#1B382B",
-          800: "#14281F",
-          900: "#0D1E16",
+          DEFAULT: "#183D30",    // Sophisticated Deep Brand Green
+          50: "#F2F7F4",
+          100: "#E2ECE6",
+          400: "#2C6B55",
+          500: "#205342",
+          600: "#183D30",
+          700: "#133127",
+          800: "#0E241D",
+          900: "#091712",
         },
         mineral: {
-          50: "#FAF9F5",
-          100: "#F3EFE6",
-          200: "#EAE5D9",
-          300: "#DCD5C8",
-          400: "#D5CEC1",
-          500: "#8A94A6",
-          600: "#64665F",
+          50: "#FBFAF6",
+          100: "#F3F0E8",
+          200: "#E9E5DA",
+          300: "#E2DDD1",
+          400: "#C8C3B7",
+          500: "#A9AAA3",        // Muted Industrial Grey
+          600: "#6E706A",
         },
         aluminum: {
-          100: "#F2F4F7",
-          200: "#E3E6EB",
-          300: "#D0D5DD",
-          400: "#98A2B3",
-          500: "#667085",
+          100: "#F4F5F6",
+          200: "#E6E8EB",
+          300: "#D3D7DC",
+          400: "#A9AAA3",
+          500: "#6E706A",
         },
         phosphor: {
-          400: "#24F0C8",
-          500: "#00E5B9",
-          600: "#00B894",
+          400: "#2DD4BF",
+          500: "#14B8A6",
+          600: "#0D9488",
         },
       },
       fontFamily: {
@@ -83,10 +83,10 @@ const config: Config = {
         mono: ["var(--font-mono)", "JetBrains Mono", "IBM Plex Mono", "SF Mono", "monospace"],
       },
       boxShadow: {
-        'warm-sm': '0 1px 3px rgba(25, 28, 26, 0.04), 0 1px 2px rgba(25, 28, 26, 0.03)',
-        'warm': '0 4px 16px -2px rgba(25, 28, 26, 0.06), 0 2px 4px -1px rgba(25, 28, 26, 0.03)',
-        'warm-md': '0 8px 24px -4px rgba(25, 28, 26, 0.08), 0 3px 6px -2px rgba(25, 28, 26, 0.04)',
-        'warm-lg': '0 16px 36px -6px rgba(25, 28, 26, 0.10), 0 6px 12px -3px rgba(25, 28, 26, 0.05)',
+        'warm-sm': '0 1px 3px rgba(24, 27, 25, 0.03), 0 1px 2px rgba(24, 27, 25, 0.02)',
+        'warm': '0 4px 16px -2px rgba(24, 27, 25, 0.05), 0 2px 4px -1px rgba(24, 27, 25, 0.02)',
+        'warm-md': '0 8px 24px -4px rgba(24, 27, 25, 0.06), 0 3px 6px -2px rgba(24, 27, 25, 0.03)',
+        'warm-lg': '0 16px 36px -6px rgba(24, 27, 25, 0.08), 0 6px 12px -3px rgba(24, 27, 25, 0.04)',
       },
       letterSpacing: {
         tightest: "-0.04em",
@@ -98,10 +98,9 @@ const config: Config = {
         widest: "0.12em",
       },
       borderRadius: {
-        'card-sm': '14px',
         'card': '18px',
-        'card-lg': '22px',
-      }
+        'subtle': '8px',
+      },
     },
   },
   plugins: [],

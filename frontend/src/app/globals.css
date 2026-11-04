@@ -3,22 +3,22 @@
 @tailwind utilities;
 
 :root {
-  --warm-bg: #EAE5D9;
-  --warm-surface: #F3EFE6;
-  --warm-card: #F8F5EE;
-  --warm-deep: #DCD5C8;
-  --warm-text: #191C1A;
-  --warm-muted: #64665F;
-  --forest-green: #244637;
-  --forest-hover: #2F5A47;
-  --muted-copper: #C8785C;
-  --muted-copper-hover: #D6886D;
-  --dark-charcoal: #171A1B;
-  --deep-cinematic: #101213;
-  --warm-border: #D5CEC1;
-  --dark-border: #303331;
-  --hairline: rgba(255, 255, 255, 0.08);
-  --hairline-light: rgba(25, 28, 26, 0.08);
+  --warm-bg: #F3F0E8;
+  --warm-surface: #E9E5DA;
+  --warm-card: #FBFAF6;
+  --warm-deep: #E2DDD1;
+  --warm-text: #181B19;
+  --warm-muted: #6E706A;
+  --forest-green: #183D30;
+  --forest-hover: #235242;
+  --muted-copper: #D47C5C;
+  --muted-copper-hover: #E08B6D;
+  --dark-charcoal: #19211D;
+  --deep-cinematic: #131715;
+  --warm-border: #E2DDD1;
+  --dark-border: #33403A;
+  --hairline-light: rgba(24, 27, 25, 0.08);
+  --hairline-dark: rgba(243, 240, 232, 0.10);
 }
 
 * {
@@ -62,15 +62,15 @@ body {
 /* Subtle Architectural Grid Patterns */
 .bg-grid-warm {
   background-image: 
-    linear-gradient(to right, rgba(25, 28, 26, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(25, 28, 26, 0.035) 1px, transparent 1px);
+    linear-gradient(to right, rgba(24, 27, 25, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 27, 25, 0.03) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
 .bg-grid-dark {
   background-image: 
-    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(243, 240, 232, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 240, 232, 0.035) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
@@ -80,14 +80,14 @@ body {
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #EAE5D9;
+  background: #F3F0E8;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D5CEC1;
+  background: #E2DDD1;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #C8785C;
+  background: #D47C5C;
 }
 
 /* Focus Visibility for Accessibility */

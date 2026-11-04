@@ -41,7 +41,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Electrolytically refined copper cathodes, bare bright millberry coils, 6063 clean architectural extrusions, brass yellow scrap, and zinc anodes.",
     heroImage: "/images/materials/copper-rod.jpg",
     textureImage: "/images/materials/copper-coil.jpg",
-    colorAccent: "#C8785C",
+    colorAccent: "#D47C5C",
     carbon_intensity_factor: 4.8,
     regulatoryQualification: "ISRI Circular Standard · REACH / RoHS Compliant",
     subcategories: [
@@ -147,7 +147,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Ti-6Al-4V aerospace turnings, tantalum capacitors, spent petrochemical reforming catalysts with high platinum/palladium assay.",
     heroImage: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#C8785C",
+    colorAccent: "#D47C5C",
     carbon_intensity_factor: 12.4,
     regulatoryQualification: "Dual ICP-OES Assayed · Basel Annex VIII Conforming",
     subcategories: [
@@ -176,7 +176,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Hot washed clear rPET bottle flakes (<30ppm PVC), injection-grade HDPE natural regrind, polypropylene copolymer granulates, and post-consumer LDPE film.",
     heroImage: "https://images.unsplash.com/photo-1526951521990-620dc14c214b?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1605600659873-d808a13e4d2a?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#244637",
+    colorAccent: "#183D30",
     carbon_intensity_factor: 1.2,
     regulatoryQualification: "EFSA / FDA Non-Objection Letter Approved for Bottle-to-Bottle",
     subcategories: [
@@ -217,7 +217,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Enterprise tier-1 data centre server motherboards, multi-layer telecom backplanes, gold-pinned IC chips, and populated memory modules.",
     heroImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#244637",
+    colorAccent: "#183D30",
     carbon_intensity_factor: 18.5,
     regulatoryQualification: "R2v3 Certified · WEEE Directive Annex VII Compliant",
     subcategories: [
@@ -258,7 +258,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Automotive EV battery packs, NMC black mass active powder, decommissioned industrial lead-acid traction cells, and commercial solar PV modules.",
     heroImage: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#C8785C",
+    colorAccent: "#D47C5C",
     carbon_intensity_factor: 5.4,
     regulatoryQualification: "UN 3480 / UN 3481 Class 9 Hazardous Cargo Certified",
     legalTradingNote: "SAFETY NOTICE: Restricted to licensed hazardous waste handlers. Transport requires UN-certified crash-tested steel cages and ADR transit manifests.",
@@ -300,7 +300,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Old corrugated cardboard (OCC 11/12), double-sorted sorted office paper (SOP), de-inked newsprint, and secondary kraft pulp reels.",
     heroImage: "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#C8785C",
+    colorAccent: "#D47C5C",
     carbon_intensity_factor: 0.9,
     regulatoryQualification: "ISRI Grade 11 OCC · EN 643 Certified",
     subcategories: [
@@ -341,7 +341,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Industrial container glass cullet, optical float glass cut-offs, crushed furnace feedstock (<25mm), and refractory ceramic tiles.",
     heroImage: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#244637",
+    colorAccent: "#183D30",
     carbon_intensity_factor: 0.4,
     regulatoryQualification: "ISRI Clean Cullet Standard · Zero Ceramic CSP",
     subcategories: [
@@ -370,7 +370,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Ambient mechanical crumb rubber mesh 30-40, high-torque industrial tyre shreds (TDF), and unvulcanized natural rubber compound scrap.",
     heroImage: "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#64665F",
+    colorAccent: "#6E706A",
     carbon_intensity_factor: 1.8,
     regulatoryQualification: "ASTM D5603 Rubber Particle Size Qualified",
     subcategories: [
@@ -399,7 +399,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Spinning mill roving waste, 100% cotton comber noil, high-tenacity post-consumer rPET textile staple fibre, and wool shoddy.",
     heroImage: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#C8785C",
+    colorAccent: "#D47C5C",
     carbon_intensity_factor: 2.1,
     regulatoryQualification: "Global Recycled Standard (GRS 4.0) Certified",
     subcategories: [
@@ -457,7 +457,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Precision 5-axis CNC machining centers, hydraulic extrusion presses, electric induction melt furnaces, and plant sub-stations.",
     heroImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#C8785C",
+    colorAccent: "#D47C5C",
     carbon_intensity_factor: 3.2,
     regulatoryQualification: "CE Marked · Machinery Directive 2006/42/EC Validated",
     subcategories: [
@@ -486,7 +486,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Unused surplus Class 300 cast steel gate valves, 75 kW high-efficiency electric motors, ANSI flanged piping spools, and pneumatic actuators.",
     heroImage: "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#244637",
+    colorAccent: "#183D30",
     carbon_intensity_factor: 2.4,
     regulatoryQualification: "Original OEM Mill Test Certificates (EN 10204 3.1)",
     subcategories: [
@@ -515,7 +515,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Reclaimed high-tensile deformed steel rebar, structural H-beams, crushed concrete aggregates (IS 383), and demolition copper wiring.",
     heroImage: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#C8785C",
+    colorAccent: "#D47C5C",
     carbon_intensity_factor: 0.5,
     regulatoryQualification: "IS 1786 / ASTM A615 Certified Rebar",
     subcategories: [

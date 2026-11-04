@@ -648,7 +648,7 @@ export async function fetchCategories(): Promise<Category[]> {
         heroImage: catalogItem?.heroImage || getCategoryFallbackImage(cat.slug) || cat.heroImage,
         textureImage: catalogItem?.textureImage || cat.textureImage || INDUSTRIAL_MATERIAL_CATALOG[0].textureImage,
         regulatoryQualification: catalogItem?.regulatoryQualification || cat.regulatoryQualification || "ISRI Circular Standard",
-        colorAccent: catalogItem?.colorAccent || cat.colorAccent || "#C8785C",
+        colorAccent: catalogItem?.colorAccent || cat.colorAccent || "#D47C5C",
         subcategories: (catalogItem?.subcategories && catalogItem.subcategories.length > 0) ? catalogItem.subcategories : (cat.subcategories || [])
       };
     });

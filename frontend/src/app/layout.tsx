@@ -37,7 +37,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${spaceGrotesk.variable} ${plusJakartaSans.variable} ${jetbrainsMono.variable}`}>
-      <body className="min-h-screen flex flex-col bg-[#EAE5D9] text-[#191C1A] selection:bg-[#C8785C] selection:text-white font-sans antialiased">
+      <body className="min-h-screen flex flex-col bg-[#F3F0E8] text-[#181B19] selection:bg-[#D47C5C] selection:text-white font-sans antialiased">
         <Navigation />
         <main className="flex-grow">
           {children}

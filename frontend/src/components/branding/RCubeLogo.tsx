@@ -4,12 +4,14 @@ interface RCubeLogoProps {
   className?: string;
   size?: "sm" | "md" | "lg" | "xl";
   showText?: boolean;
+  variant?: "light" | "dark";
 }
 
 export const RCubeLogo: React.FC<RCubeLogoProps> = ({
   className = "",
   size = "md",
   showText = true,
+  variant = "light",
 }) => {
   const sizeMap = {
     sm: { box: 30, text: "text-sm", sub: "text-[9px]" },
@@ -19,25 +21,30 @@ export const RCubeLogo: React.FC<RCubeLogoProps> = ({
   };
 
   const current = sizeMap[size];
+  const isLight = variant === "light";
 
   return (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
       {/* Precision Architectural R³ Geometric Monogram */}
       <div 
-        className="relative flex items-center justify-center shrink-0 border border-white/25 bg-obsidian-900 rounded-sm overflow-hidden shadow-sm"
+        className={`relative flex items-center justify-center shrink-0 rounded-sm overflow-hidden shadow-sm transition-colors duration-200 ${
+          isLight
+            ? "border border-[#181B19]/20 bg-[#183D30]"
+            : "border border-white/25 bg-[#19211D]"
+        }`}
         style={{ width: current.box, height: current.box }}
       >
         {/* Architectural 4-corner calibration ticks */}
-        <div className="absolute top-0 left-0 w-1.5 h-1.5 border-t border-l border-copper-400" />
-        <div className="absolute top-0 right-0 w-1.5 h-1.5 border-t border-r border-copper-400" />
-        <div className="absolute bottom-0 left-0 w-1.5 h-1.5 border-b border-l border-copper-400" />
-        <div className="absolute bottom-0 right-0 w-1.5 h-1.5 border-b border-r border-copper-400" />
+        <div className="absolute top-0 left-0 w-1.5 h-1.5 border-t border-l border-[#D47C5C]" />
+        <div className="absolute top-0 right-0 w-1.5 h-1.5 border-t border-r border-[#D47C5C]" />
+        <div className="absolute bottom-0 left-0 w-1.5 h-1.5 border-b border-l border-[#D47C5C]" />
+        <div className="absolute bottom-0 right-0 w-1.5 h-1.5 border-b border-r border-[#D47C5C]" />
 
         {/* Central Monogram */}
         <div className="relative z-10 flex items-baseline font-mono font-black tracking-tighter leading-none text-white">
           <span style={{ fontSize: current.box * 0.52 }}>R</span>
           <span 
-            className="text-copper-400 font-bold ml-0.5" 
+            className="text-[#D47C5C] font-bold ml-0.5" 
             style={{ fontSize: current.box * 0.32, transform: "translateY(-35%)" }}
           >
             3
@@ -49,15 +56,15 @@ export const RCubeLogo: React.FC<RCubeLogoProps> = ({
       {showText && (
         <div className="flex flex-col tracking-tight">
           <div className="flex items-center gap-1.5 leading-none">
-            <span className={`font-mono font-black tracking-tight text-white ${current.text}`}>
+            <span className={`font-mono font-black tracking-tight ${isLight ? "text-[#181B19]" : "text-white"} ${current.text}`}>
               R³
             </span>
-            <span className="text-white/30 font-light text-xs">/</span>
-            <span className="font-sans font-bold text-white tracking-wider text-xs uppercase">
+            <span className={`${isLight ? "text-[#181B19]/35" : "text-white/30"} font-light text-xs`}>/</span>
+            <span className={`font-sans font-bold tracking-wider text-xs uppercase ${isLight ? "text-[#181B19]" : "text-white"}`}>
               R CUBE
             </span>
           </div>
-          <span className={`font-mono text-copper-400/90 tracking-wider uppercase font-medium mt-1 leading-none ${current.sub}`}>
+          <span className={`font-mono text-[#D47C5C] tracking-wider uppercase font-semibold mt-1 leading-none ${current.sub}`}>
             INDUSTRIAL MATERIAL EXCHANGE
           </span>
         </div>
