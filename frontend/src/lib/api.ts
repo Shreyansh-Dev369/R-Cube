@@ -214,7 +214,7 @@ export const FALLBACK_LISTINGS: Listing[] = [
     regulatory_qualification: "Standard Non-Hazardous Metal Commodity",
     images: buildStructuredGallery(
       "non-ferrous-metals",
-      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1200&q=80",
+      "/images/materials/copper-rod.jpg",
       "Electrolytic Copper Millberry (Cu 99.98%)"
     ),
     created_at: "2026-11-01T10:00:00Z"
@@ -304,7 +304,7 @@ export const FALLBACK_LISTINGS: Listing[] = [
     regulatory_qualification: "Standard Non-Hazardous Alloy",
     images: buildStructuredGallery(
       "ferrous-metals",
-      "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
       "Austenitic Stainless Steel 316L Solids"
     ),
     created_at: "2026-11-01T15:30:00Z"
@@ -485,7 +485,7 @@ export const FALLBACK_LISTINGS: Listing[] = [
     regulatory_qualification: "Standard Paper & Packaging Commodity",
     images: buildStructuredGallery(
       "paper-and-fibre",
-      "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=1200&q=80",
       "Old Corrugated Cardboard Bales (OCC 11)"
     ),
     created_at: "2026-11-01T11:00:00Z"
@@ -620,7 +620,7 @@ export const FALLBACK_LISTINGS: Listing[] = [
     regulatory_qualification: "Standard Construction Steel Commodity",
     images: buildStructuredGallery(
       "construction-and-demolition",
-      "https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
       "Reclaimed Tensile Steel Rebar Fe 500D"
     ),
     created_at: "2026-11-01T14:00:00Z"
@@ -645,11 +645,11 @@ export async function fetchCategories(): Promise<Category[]> {
       );
       return {
         ...cat,
-        heroImage: cat.heroImage || catalogItem?.heroImage || INDUSTRIAL_MATERIAL_CATALOG[0].heroImage,
-        textureImage: cat.textureImage || catalogItem?.textureImage || INDUSTRIAL_MATERIAL_CATALOG[0].textureImage,
-        regulatoryQualification: cat.regulatoryQualification || catalogItem?.regulatoryQualification || "ISRI Circular Standard",
-        colorAccent: cat.colorAccent || catalogItem?.colorAccent || "#D97253",
-        subcategories: (cat.subcategories && cat.subcategories.length > 0) ? cat.subcategories : (catalogItem?.subcategories || [])
+        heroImage: catalogItem?.heroImage || getCategoryFallbackImage(cat.slug) || cat.heroImage,
+        textureImage: catalogItem?.textureImage || cat.textureImage || INDUSTRIAL_MATERIAL_CATALOG[0].textureImage,
+        regulatoryQualification: catalogItem?.regulatoryQualification || cat.regulatoryQualification || "ISRI Circular Standard",
+        colorAccent: catalogItem?.colorAccent || cat.colorAccent || "#C8785C",
+        subcategories: (catalogItem?.subcategories && catalogItem.subcategories.length > 0) ? catalogItem.subcategories : (cat.subcategories || [])
       };
     });
   } catch (err) {

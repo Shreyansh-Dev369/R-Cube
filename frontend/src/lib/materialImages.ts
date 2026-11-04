@@ -39,9 +39,9 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     code: "NON-FER",
     tagline: "High-Conductivity & Precision Non-Ferrous Alloys",
     description: "Electrolytically refined copper cathodes, bare bright millberry coils, 6063 clean architectural extrusions, brass yellow scrap, and zinc anodes.",
-    heroImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#D97253",
+    heroImage: "/images/materials/copper-rod.jpg",
+    textureImage: "/images/materials/copper-coil.jpg",
+    colorAccent: "#C8785C",
     carbon_intensity_factor: 4.8,
     regulatoryQualification: "ISRI Circular Standard · REACH / RoHS Compliant",
     subcategories: [
@@ -54,8 +54,8 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
         purity_benchmark: "99.98% - 99.99% Cu",
         reference_benchmark_price: 8950.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+        image_url: "/images/materials/copper-rod.jpg",
+        closeup_url: "/images/materials/copper-wire-millberry.jpg"
       },
       {
         id: "sub-al-extrusions",
@@ -78,8 +78,8 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
         purity_benchmark: "Cu 65% / Zn 35%",
         reference_benchmark_price: 5600.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
+        image_url: "/images/materials/copper-scrap-raw.jpg",
+        closeup_url: "/images/materials/copper-rod.jpg"
       },
       {
         id: "sub-al-ubc",
@@ -102,49 +102,37 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     slug: "ferrous-metals",
     name: "Ferrous Metals",
     code: "FER",
-    tagline: "Structural Heavy Melting Steel & Austenitic Alloys",
-    description: "Heavy melting steel (HMS 1/2), austenitic stainless steel 304/316 plate off-cuts, rolled steel coils, auto cast iron, and briquetted turnings.",
-    heroImage: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#8A96A6",
-    carbon_intensity_factor: 1.9,
-    regulatoryQualification: "ISRI 200-206 Grade Standard · ASTM A370",
+    tagline: "High-Melting Steel Scrap, Plate & Marine Turnings",
+    description: "Heavy melting steel (HMS 1/2), 316L/304 marine grade stainless scrap, carbon steel punchings, and clean ductile iron turnings.",
+    heroImage: "/images/materials/steel-scrap-compacted.jpg",
+    textureImage: "/images/materials/rebar-mesh.jpg",
+    colorAccent: "#8A94A6",
+    carbon_intensity_factor: 1.6,
+    regulatoryQualification: "ISRI 200-206 Certified Heavy Melting Steel",
     subcategories: [
       {
-        id: "sub-ss-316",
-        slug: "stainless-steel-scrap",
-        name: "Austenitic Stainless Steel 316/304",
-        standard_grade: "AISI 316L / 1.4404",
-        typical_form: "Laser Cut Plates & Solids",
-        purity_benchmark: "Fe 68% · Cr 18% · Ni 12%",
-        reference_benchmark_price: 1650.0,
-        pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
-      },
-      {
-        id: "sub-hms",
+        id: "sub-hms-12",
         slug: "heavy-melting-steel-hms",
         name: "Heavy Melting Steel (HMS 1/2 80:20)",
         standard_grade: "ISRI 200-202",
-        typical_form: "Sheared & Baled Steel",
-        purity_benchmark: "Thickness > 6mm",
+        typical_form: "Cut Plate / Structural Scrap",
+        purity_benchmark: "Fe > 92% · S < 0.05%",
         reference_benchmark_price: 420.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&q=80"
+        image_url: "/images/materials/steel-scrap-compacted.jpg",
+        closeup_url: "/images/materials/rebar-mesh.jpg"
       },
       {
-        id: "sub-steel-coils",
-        slug: "cold-rolled-steel-coils",
-        name: "Prime Surplus Cold Rolled Steel Coils",
-        standard_grade: "EN 10130 DC01",
-        typical_form: "Slit Coils & Master Coils",
-        purity_benchmark: "Prime Mill Overstock",
-        reference_benchmark_price: 780.0,
+        id: "sub-ss-316",
+        slug: "stainless-steel-316-turnings",
+        name: "Stainless Steel 316L Marine Turnings",
+        standard_grade: "AISI 316L / DIN 1.4404",
+        typical_form: "Baled / Loose Turnings",
+        purity_benchmark: "Cr 16-18% · Ni 10-14% · Mo 2-3%",
+        reference_benchmark_price: 2650.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&q=80"
+        image_url: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+        closeup_url: "https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -155,37 +143,25 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     slug: "precious-and-specialty-metals",
     name: "Precious & Specialty Metals",
     code: "PREC-SPEC",
-    tagline: "Aerospace Titanium, Silver Contacts & Superalloys",
-    description: "Vacuum-melted titanium Ti-6Al-4V turnings, high-purity electrical silver contact rivets, tungsten carbide tooling inserts, and cobalt alloys.",
-    heroImage: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#C59B27",
-    carbon_intensity_factor: 12.5,
-    regulatoryQualification: "ISO 9001 / AS9100 Aerospace Assay Certified",
+    tagline: "Aerospace Titanium, Platinum Group Slimes & Catalyst Beads",
+    description: "Ti-6Al-4V aerospace turnings, tantalum capacitors, spent petrochemical reforming catalysts with high platinum/palladium assay.",
+    heroImage: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    textureImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#C8785C",
+    carbon_intensity_factor: 12.4,
+    regulatoryQualification: "Dual ICP-OES Assayed · Basel Annex VIII Conforming",
     subcategories: [
       {
-        id: "sub-ti-gr5",
+        id: "sub-ti-6al4v",
         slug: "titanium-grade-5-scrap",
-        name: "Titanium Grade 5 (Ti-6Al-4V)",
-        standard_grade: "AMS 4911 Aerospace",
-        typical_form: "Turnings & Solids",
+        name: "Titanium Grade 5 (Ti-6Al-4V) Turnings",
+        standard_grade: "AMS 4911 Clean",
+        typical_form: "Degreased Loose Turnings",
         purity_benchmark: "Ti 90% · Al 6% · V 4%",
         reference_benchmark_price: 11200.0,
         pricing_unit: "MT",
         image_url: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
-      },
-      {
-        id: "sub-ag-contacts",
-        slug: "industrial-silver-contacts",
-        name: "Industrial Silver Contacts (Ag 90%)",
-        standard_grade: "Bimetallic Rivets",
-        typical_form: "Sealed Steel Drums",
-        purity_benchmark: "Fine Silver 90.0%",
-        reference_benchmark_price: 780000.0,
-        pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
+        closeup_url: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -196,49 +172,37 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     slug: "plastics-and-polymers",
     name: "Plastics & Polymers",
     code: "POLY",
-    tagline: "Translucent Crystalline Resins & Hot-Washed Flakes",
-    description: "Hot-washed clear rPET bottle flakes (<25ppm PVC), injection-molding grade blue HDPE drum regrind, LDPE film bales, and ABS purge.",
-    heroImage: "https://images.unsplash.com/photo-1605600659873-d808a13e4d2a?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#3D7863",
-    carbon_intensity_factor: 1.4,
-    regulatoryQualification: "CIPET / ISO 15270 Mechanical Recycling Standard",
+    tagline: "Food-Grade rPET Flakes, Regrind & Technical Resins",
+    description: "Hot washed clear rPET bottle flakes (<30ppm PVC), injection-grade HDPE natural regrind, polypropylene copolymer granulates, and post-consumer LDPE film.",
+    heroImage: "https://images.unsplash.com/photo-1526951521990-620dc14c214b?auto=format&fit=crop&w=1200&q=80",
+    textureImage: "https://images.unsplash.com/photo-1605600659873-d808a13e4d2a?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#244637",
+    carbon_intensity_factor: 1.2,
+    regulatoryQualification: "EFSA / FDA Non-Objection Letter Approved for Bottle-to-Bottle",
     subcategories: [
       {
-        id: "sub-rpet-flakes",
-        slug: "rpet-clear-flakes",
-        name: "Hot Washed Clear rPET Flakes",
-        standard_grade: "Bottle-to-Bottle IV 0.76",
+        id: "sub-rpet-clear",
+        slug: "clear-rpet-bottle-flakes",
+        name: "Clear Hot-Washed rPET Flakes",
+        standard_grade: "Food Contact Grade (IV 0.74)",
         typical_form: "Flakes (10-12mm)",
-        purity_benchmark: "PVC < 25 ppm · Moisture < 0.5%",
+        purity_benchmark: "PVC < 25 ppm · Moisture < 0.8%",
         reference_benchmark_price: 1150.0,
         pricing_unit: "MT",
         image_url: "https://images.unsplash.com/photo-1605600659873-d808a13e4d2a?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80"
+        closeup_url: "https://images.unsplash.com/photo-1526951521990-620dc14c214b?auto=format&fit=crop&w=800&q=80"
       },
       {
-        id: "sub-hdpe-regrind",
-        slug: "hdpe-drum-regrind",
-        name: "HDPE Blue Drum Regrind Granules",
-        standard_grade: "Blow Molding MFI 0.05",
-        typical_form: "Regrind Granules",
-        purity_benchmark: "Density 0.952 g/cm³",
-        reference_benchmark_price: 980.0,
+        id: "sub-hdpe-blow",
+        slug: "hdpe-blow-moulding-regrind",
+        name: "HDPE Drum & Bottle Regrind",
+        standard_grade: "Natural Blow Grade (MFI 0.3)",
+        typical_form: "Regrind Chips (8mm)",
+        purity_benchmark: "Purity > 99.2%",
+        reference_benchmark_price: 890.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80",
+        image_url: "https://images.unsplash.com/photo-1526951521990-620dc14c214b?auto=format&fit=crop&w=800&q=80",
         closeup_url: "https://images.unsplash.com/photo-1605600659873-d808a13e4d2a?auto=format&fit=crop&w=800&q=80"
-      },
-      {
-        id: "sub-ldpe-film",
-        slug: "ldpe-grade-a-film",
-        name: "LDPE Grade-A Clean Film Bales",
-        standard_grade: "98/2 Natural Translucent",
-        typical_form: "Hydraulic Bales",
-        purity_benchmark: "Post-Industrial 99%",
-        reference_benchmark_price: 740.0,
-        pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -246,51 +210,39 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
   // 5. ELECTRONIC WASTE & IT ASSETS
   {
     id: "cat-ewaste",
-    slug: "electronic-waste",
-    name: "Electronics & E-Waste",
+    slug: "electronic-waste-and-it-hardware",
+    name: "Electronic Waste",
     code: "E-WASTE",
-    tagline: "Datacenter Hardware, Gold-Finger PCBs & Telecom Racks",
-    description: "Populated multi-socket server motherboards, enterprise networking chassis, gold contact RAM modules, and telecom switching boards.",
+    tagline: "Decommissioned Server Racks, High-Grade Motherboards & IC Chips",
+    description: "Enterprise tier-1 data centre server motherboards, multi-layer telecom backplanes, gold-pinned IC chips, and populated memory modules.",
     heroImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#E6C65A",
-    carbon_intensity_factor: 6.2,
-    regulatoryQualification: "R2v3 Certified · Basel Convention Annex VIII Compliant",
+    textureImage: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#244637",
+    carbon_intensity_factor: 18.5,
+    regulatoryQualification: "R2v3 Certified · WEEE Directive Annex VII Compliant",
     subcategories: [
       {
-        id: "sub-server-pcb",
-        slug: "server-motherboards-high-grade",
-        name: "Populated Enterprise Server Motherboards",
-        standard_grade: "Tier-1 Multi-Socket Gold",
-        typical_form: "Crated Gaylord Carts",
-        purity_benchmark: "Au 180-240 g/MT Yield",
+        id: "sub-server-mb",
+        slug: "high-grade-server-motherboards",
+        name: "High-Grade Enterprise Server Motherboards",
+        standard_grade: "Tier-1 Clean (No Heat Sinks)",
+        typical_form: "Crated Gaylords (500 kg)",
+        purity_benchmark: "Gold > 280 g/MT · Silver > 650 g/MT",
         reference_benchmark_price: 18500.0,
         pricing_unit: "MT",
         image_url: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=800&q=80"
-      },
-      {
-        id: "sub-server-racks",
-        slug: "datacenter-server-racks",
-        name: "Enterprise Server Racks & Network Switchgear",
-        standard_grade: "Complete ITAD Decommissioned",
-        typical_form: "Crated 42U Cabinets",
-        purity_benchmark: "Dual Xeon / EPYC Substrates",
-        reference_benchmark_price: 14200.0,
-        pricing_unit: "Lot",
-        image_url: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+        closeup_url: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80"
       },
       {
         id: "sub-gold-ram",
-        slug: "gold-finger-ram-memory",
-        name: "Gold Finger RAM Modules (DDR3/DDR4)",
-        standard_grade: "ISRI High-Grade Memory",
-        typical_form: "ESD Trays in Drums",
-        purity_benchmark: "Au 450 g/MT Yield",
+        slug: "gold-edge-ram-memory-modules",
+        name: "DDR4 / DDR5 Gold Edge RAM Modules",
+        standard_grade: "Clean Unbroken Sticks",
+        typical_form: "ESD Sealed Drums",
+        purity_benchmark: "Gold Recovery > 420 g/MT",
         reference_benchmark_price: 32000.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=800&q=80",
+        image_url: "https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=800&q=80",
         closeup_url: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
       }
     ]
@@ -305,8 +257,8 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     tagline: "Spent EV Lithium-Ion Modules, Solar PV & Black Mass",
     description: "Automotive EV battery packs, NMC black mass active powder, decommissioned industrial lead-acid traction cells, and commercial solar PV modules.",
     heroImage: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1545208942-e1c9c916524b?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#F59E0B",
+    textureImage: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#C8785C",
     carbon_intensity_factor: 5.4,
     regulatoryQualification: "UN 3480 / UN 3481 Class 9 Hazardous Cargo Certified",
     legalTradingNote: "SAFETY NOTICE: Restricted to licensed hazardous waste handlers. Transport requires UN-certified crash-tested steel cages and ADR transit manifests.",
@@ -321,7 +273,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
         reference_benchmark_price: 4800.0,
         pricing_unit: "MT",
         image_url: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1545208942-e1c9c916524b?auto=format&fit=crop&w=800&q=80"
+        closeup_url: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80"
       },
       {
         id: "sub-black-mass",
@@ -332,20 +284,8 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
         purity_benchmark: "Ni 22%, Co 18%, Li 5%",
         reference_benchmark_price: 12500.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=80"
-      },
-      {
-        id: "sub-solar-pv",
-        slug: "solar-pv-modules",
-        name: "Decommissioned Commercial Solar PV Modules",
-        standard_grade: "Monocrystalline Tier-1",
-        typical_form: "Strapped Wood Pallets",
-        purity_benchmark: "Silicon Cells & Al Frame",
-        reference_benchmark_price: 38.0,
-        pricing_unit: "Unit",
-        image_url: "https://images.unsplash.com/photo-1545208942-e1c9c916524b?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=80"
+        image_url: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80",
+        closeup_url: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -358,9 +298,9 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     code: "FIBRE",
     tagline: "Hydraulic Export OCC Bales & Kraft Mill Reels",
     description: "Old corrugated cardboard (OCC 11/12), double-sorted sorted office paper (SOP), de-inked newsprint, and secondary kraft pulp reels.",
-    heroImage: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#A38257",
+    heroImage: "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=1200&q=80",
+    textureImage: "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#C8785C",
     carbon_intensity_factor: 0.9,
     regulatoryQualification: "ISRI Grade 11 OCC · EN 643 Certified",
     subcategories: [
@@ -373,7 +313,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
         purity_benchmark: "Moisture < 10% · Prohibitives < 1%",
         reference_benchmark_price: 195.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80",
+        image_url: "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80",
         closeup_url: "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=80"
       },
       {
@@ -386,7 +326,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
         reference_benchmark_price: 340.0,
         pricing_unit: "MT",
         image_url: "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80"
+        closeup_url: "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -397,25 +337,25 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     slug: "glass-and-ceramics",
     name: "Glass & Ceramics",
     code: "GLASS",
-    tagline: "Low-Iron Float Cullet & Refractory Aggregates",
-    description: "Colour-sorted flint clear glass cullet, sorted amber container cullet, architectural float off-cuts, and technical ceramic scrap.",
+    tagline: "Colour-Sorted Flint, Amber & Green Furnace Cullet",
+    description: "Industrial container glass cullet, optical float glass cut-offs, crushed furnace feedstock (<25mm), and refractory ceramic tiles.",
     heroImage: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#8EE5E8",
-    carbon_intensity_factor: 0.6,
-    regulatoryQualification: "ISRI Flint Silica Standard · ISO 14021",
+    textureImage: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#244637",
+    carbon_intensity_factor: 0.4,
+    regulatoryQualification: "ISRI Clean Cullet Standard · Zero Ceramic CSP",
     subcategories: [
       {
         id: "sub-flint-cullet",
-        slug: "clear-flint-glass-cullet",
-        name: "Low-Iron Float Glass Cullet",
-        standard_grade: "ISRI Flint Clean Cullet",
-        typical_form: "Crushed 10-25mm Aggregate",
-        purity_benchmark: "Fe₂O₃ < 0.015% · SiO₂ 72.5%",
-        reference_benchmark_price: 145.0,
+        slug: "flint-clear-cullet",
+        name: "Flint Clear Glass Cullet",
+        standard_grade: "ISRI Flint Furnaceready",
+        typical_form: "Crushed Aggregates (10-25mm)",
+        purity_benchmark: "Non-Glass Residue < 0.05%",
+        reference_benchmark_price: 110.0,
         pricing_unit: "MT",
         image_url: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80"
+        closeup_url: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -423,28 +363,28 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
   // 9. RUBBER & TYRES
   {
     id: "cat-rubber",
-    slug: "rubber-and-tyres",
-    name: "Rubber & Tyres",
+    slug: "rubber-and-elastomers",
+    name: "Rubber & Elastomers",
     code: "RUBBER",
-    tagline: "Ambient Crumb Rubber & Conveyor Compounds",
-    description: "Ambient granulated crumb rubber (30 mesh in 1 MT jumbo bags), shredded tyre TDF chips, and cured multi-ply steel cord conveyor belts.",
+    tagline: "Steel-Free Crumb Rubber, Shreds & Devulcanized Reclaim",
+    description: "Ambient mechanical crumb rubber mesh 30-40, high-torque industrial tyre shreds (TDF), and unvulcanized natural rubber compound scrap.",
     heroImage: "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#5A6474",
-    carbon_intensity_factor: 1.1,
-    regulatoryQualification: "ASTM D5603 Rubber Recycling Standard",
+    textureImage: "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#64665F",
+    carbon_intensity_factor: 1.8,
+    regulatoryQualification: "ASTM D5603 Rubber Particle Size Qualified",
     subcategories: [
       {
-        id: "sub-crumb-rubber",
-        slug: "ambient-crumb-rubber-30mesh",
-        name: "Ambient Crumb Rubber (30 Mesh)",
-        standard_grade: "Wire-Free 99.9%",
+        id: "sub-crumb-30",
+        slug: "crumb-rubber-mesh-30",
+        name: "Steel-Free Crumb Rubber (Mesh 30)",
+        standard_grade: "ASTM Grade 1 Reclaim",
         typical_form: "1 MT Super Sacks",
-        purity_benchmark: "Ash < 8% · Natural Polymer > 45%",
-        reference_benchmark_price: 410.0,
+        purity_benchmark: "Fiber < 0.2% · Magnetics < 0.01%",
+        reference_benchmark_price: 360.0,
         pricing_unit: "MT",
         image_url: "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80"
+        closeup_url: "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -452,28 +392,28 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
   // 10. TEXTILES & FIBRES
   {
     id: "cat-textiles",
-    slug: "textiles-and-leather",
-    name: "Textiles & Industrial Fibres",
+    slug: "textiles-and-fibres",
+    name: "Textiles & Fibres",
     code: "TEXTILE",
-    tagline: "100% Cotton Knitting Clips & Synthetic Waste",
-    description: "Post-industrial white combed cotton clips, polyester staple yarn spinning off-cuts, and reusable technical industrial filter media.",
-    heroImage: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1528458876861-544fd1761a91?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#847577",
-    carbon_intensity_factor: 2.2,
-    regulatoryQualification: "OEKO-TEX Standard 100 Recycled Feedstock",
+    tagline: "Pre-Consumer Cotton Yarn Waste, Denim Clips & Recycled Polyester",
+    description: "Spinning mill roving waste, 100% cotton comber noil, high-tenacity post-consumer rPET textile staple fibre, and wool shoddy.",
+    heroImage: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1200&q=80",
+    textureImage: "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#C8785C",
+    carbon_intensity_factor: 2.1,
+    regulatoryQualification: "Global Recycled Standard (GRS 4.0) Certified",
     subcategories: [
       {
         id: "sub-cotton-clips",
-        slug: "cotton-knitting-clips",
-        name: "Post-Industrial 100% White Cotton Clips",
-        standard_grade: "Undyed Combed Cotton",
-        typical_form: "Hydraulic Textile Bales",
-        purity_benchmark: "Zero Synthetic Blends",
-        reference_benchmark_price: 820.0,
+        slug: "pre-consumer-cotton-clips",
+        name: "100% White Cotton Comber Noil",
+        standard_grade: "Export Spinning Quality",
+        typical_form: "Hydraulic Compressed Bales",
+        purity_benchmark: "Staple Length 22-24mm",
+        reference_benchmark_price: 1350.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1528458876861-544fd1761a91?auto=format&fit=crop&w=800&q=80"
+        image_url: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=80",
+        closeup_url: "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -483,26 +423,26 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     id: "cat-wood",
     slug: "wood-and-biomass",
     name: "Wood & Biomass",
-    code: "BIOMASS",
-    tagline: "Industrial EPAL Hardwood Pallets & Fuel Pellets",
-    description: "Reclaimed EPAL/Euro timber pallets, compressed biomass wood pellets (ENplus-A1), plywood off-cuts, and sawmill residue.",
-    heroImage: "https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#B08968",
-    carbon_intensity_factor: 0.8,
-    regulatoryQualification: "FSC Controlled Wood · ENplus A1 Certified",
+    code: "WOOD",
+    tagline: "Kiln-Dried Hardwood Offcuts, Untreated Sawdust & Wood Pellets",
+    description: "Industrial timber manufacturing offcuts, chemical-free oak/pine planer shavings, ENplus-A1 certified wood pellets, and bark mulch.",
+    heroImage: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+    textureImage: "https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#8A94A6",
+    carbon_intensity_factor: -0.8,
+    regulatoryQualification: "FSC Recycled 100% · ENplus A1 Certified",
     subcategories: [
       {
-        id: "sub-wood-pallets",
-        slug: "epal-hardwood-pallets",
-        name: "Reconditioned EPAL Hardwood Pallets",
-        standard_grade: "Grade A Heat-Treated ISPM-15",
-        typical_form: "Stacked Columns (25 Pallets)",
-        purity_benchmark: "1200x800mm Standard",
-        reference_benchmark_price: 14.5,
-        pricing_unit: "Unit",
-        image_url: "https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=800&q=80"
+        id: "sub-hardwood-chips",
+        slug: "kiln-dried-hardwood-chips",
+        name: "Untreated Hardwood Processing Chips",
+        standard_grade: "FSC Controlled Wood",
+        typical_form: "Bulk Walking Floor Loads",
+        purity_benchmark: "Moisture < 12% · Ash < 0.5%",
+        reference_benchmark_price: 145.0,
+        pricing_unit: "MT",
+        image_url: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80",
+        closeup_url: "https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -510,40 +450,28 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
   // 12. INDUSTRIAL MACHINERY & EQUIPMENT
   {
     id: "cat-machinery",
-    slug: "industrial-and-reusable-equipment",
-    name: "Industrial Machinery & Equipment",
-    code: "EQUIP",
-    tagline: "Heavy Electric Motors, CNC Lathes & Step-Down Transformers",
-    description: "Refurbished and decommissioned AC induction electric motors (ISRI Elmo), step-down oil transformers, CNC milling centers, and centrifugal pumps.",
-    heroImage: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#4A6FA5",
-    carbon_intensity_factor: 3.5,
-    regulatoryQualification: "IEC 60034 Standard · Factory Decommissioned",
+    slug: "machinery-and-equipment",
+    name: "Machinery & Equipment",
+    code: "MACH",
+    tagline: "Decommissioned CNC Machine Tools, Turbines & Hydraulic Presses",
+    description: "Precision 5-axis CNC machining centers, hydraulic extrusion presses, electric induction melt furnaces, and plant sub-stations.",
+    heroImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80",
+    textureImage: "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#C8785C",
+    carbon_intensity_factor: 3.2,
+    regulatoryQualification: "CE Marked · Machinery Directive 2006/42/EC Validated",
     subcategories: [
       {
-        id: "sub-electric-motors",
-        slug: "electric-motors-elmo",
-        name: "Heavy AC Electric Motors (ISRI Elmo)",
-        standard_grade: "Copper-Wound Induction",
-        typical_form: "Crated on Heavy Skids",
-        purity_benchmark: "Cu Core 12-16% · Steel Stator",
-        reference_benchmark_price: 950.0,
-        pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
-      },
-      {
-        id: "sub-cnc-lathe",
-        slug: "cnc-machining-lathes",
-        name: "Surplus 5-Axis CNC Milling Centers",
-        standard_grade: "Working Tested Condition",
-        typical_form: "Heavy Crated Machine Tool",
-        purity_benchmark: "Original Mill Test & Hours Log",
-        reference_benchmark_price: 48500.0,
+        id: "sub-cnc-mill",
+        slug: "5-axis-cnc-vertical-mill",
+        name: "DMG Mori 5-Axis CNC Machining Center",
+        standard_grade: "Operational / Serviced 2024",
+        typical_form: "Skidded Rigged Unit",
+        purity_benchmark: "Spindle Runout < 0.003mm",
+        reference_benchmark_price: 78000.0,
         pricing_unit: "Unit",
-        image_url: "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
+        image_url: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+        closeup_url: "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -551,28 +479,28 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
   // 13. INDUSTRIAL SURPLUS, MRO & COMPONENTS
   {
     id: "cat-surplus",
-    slug: "industrial-surplus",
+    slug: "industrial-surplus-and-mro",
     name: "Industrial Surplus & MRO",
-    code: "SURPLUS",
-    tagline: "Titanium Tubing, ASME Flanged Valves & Roller Bearings",
-    description: "Factory overstock seamless titanium heat exchanger tubing, ASME Class 300 stainless flanged valves, and precision spherical roller bearings.",
-    heroImage: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
-    textureImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#DE856A",
-    carbon_intensity_factor: 2.2,
-    regulatoryQualification: "Mill Test Reports (MTR) EN 10204 3.1 Certified",
+    code: "SURP",
+    tagline: "ANSI Gate Valves, Electric Motors & Flanged Pipe Assemblies",
+    description: "Unused surplus Class 300 cast steel gate valves, 75 kW high-efficiency electric motors, ANSI flanged piping spools, and pneumatic actuators.",
+    heroImage: "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=1200&q=80",
+    textureImage: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80",
+    colorAccent: "#244637",
+    carbon_intensity_factor: 2.4,
+    regulatoryQualification: "Original OEM Mill Test Certificates (EN 10204 3.1)",
     subcategories: [
       {
-        id: "sub-titanium-tubing",
-        slug: "precision-valves-tubing",
-        name: "Seamless Titanium Heat Exchanger Tubing",
-        standard_grade: "ASTM B338 Grade 2",
-        typical_form: "Crated Wood Bundles",
-        purity_benchmark: "MTR 3.1 Heat Certified",
-        reference_benchmark_price: 14500.0,
-        pricing_unit: "Lot",
-        image_url: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
+        id: "sub-gate-valves",
+        slug: "ansi-class-300-gate-valves",
+        name: "Class 300 WCB Flanged Gate Valves",
+        standard_grade: "ASME B16.34 Unused",
+        typical_form: "Palletized Wooden Crates",
+        purity_benchmark: "Hydrostatic Shell Tested (1100 PSI)",
+        reference_benchmark_price: 640.0,
+        pricing_unit: "Unit",
+        image_url: "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=800&q=80",
+        closeup_url: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80"
       }
     ]
   },
@@ -587,7 +515,7 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
     description: "Reclaimed high-tensile deformed steel rebar, structural H-beams, crushed concrete aggregates (IS 383), and demolition copper wiring.",
     heroImage: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
     textureImage: "https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80",
-    colorAccent: "#E5989B",
+    colorAccent: "#C8785C",
     carbon_intensity_factor: 0.5,
     regulatoryQualification: "IS 1786 / ASTM A615 Certified Rebar",
     subcategories: [
@@ -600,8 +528,8 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
         purity_benchmark: "Yield Strength > 500 MPa",
         reference_benchmark_price: 490.0,
         pricing_unit: "MT",
-        image_url: "https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80",
-        closeup_url: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+        image_url: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80",
+        closeup_url: "https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80"
       }
     ]
   }
@@ -610,8 +538,30 @@ export const INDUSTRIAL_MATERIAL_CATALOG: CategoryImageData[] = [
 // Helper: Category-specific fallback image
 export function getCategoryFallbackImage(categorySlug?: string): string {
   if (!categorySlug) return INDUSTRIAL_MATERIAL_CATALOG[0].heroImage;
+  const s = categorySlug.toLowerCase().replace(/^cat-/, "");
+  
+  // 1. Exact match by slug or ID (prevents "ferrous" matching "non-ferrous")
+  const exact = INDUSTRIAL_MATERIAL_CATALOG.find(
+    (c) => c.slug === categorySlug || 
+           c.id === categorySlug || 
+           c.slug === s || 
+           c.id.replace(/^cat-/, "") === s ||
+           c.name.toLowerCase() === s
+  );
+  if (exact) return exact.heroImage;
+
+  // 2. Specific guard for ferrous vs non-ferrous
+  if (s === "ferrous" || s === "ferrous-metals") {
+    const fer = INDUSTRIAL_MATERIAL_CATALOG.find((c) => c.slug === "ferrous-metals");
+    if (fer) return fer.heroImage;
+  }
+
+  // 3. Fallback prefix/substring match
   const match = INDUSTRIAL_MATERIAL_CATALOG.find(
-    (c) => c.slug === categorySlug || c.id === categorySlug
+    (c) => (!s.startsWith("ferrous") && c.slug.includes(s)) || 
+           c.id.toLowerCase().includes(s) || 
+           s.includes(c.slug) || 
+           c.name.toLowerCase().includes(s)
   );
   return match ? match.heroImage : INDUSTRIAL_MATERIAL_CATALOG[0].heroImage;
 }
@@ -663,9 +613,9 @@ export function buildStructuredGallery(
     },
     {
       id: "img-assay",
-      image_url: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+      image_url: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
       view_type: "assay",
-      caption: "Accredited Laboratory Assay Documentation & Spectrometry Slip",
+      caption: "Accredited Laboratory Assay Documentation & Spectrometry Verification",
       is_primary: false
     }
   ];

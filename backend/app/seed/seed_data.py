@@ -351,7 +351,7 @@ async def seed_database():
                 "ai_verified": True,
                 "ai_pred": "Non-Ferrous: Copper Millberry / Bright Wire",
                 "confidence": 0.984,
-                "img": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80"
+                "img": "/images/materials/copper-rod.jpg"
             },
             {
                 "code": "RC-2026-FE-0084",
@@ -376,7 +376,7 @@ async def seed_database():
                 "ai_verified": True,
                 "ai_pred": "Ferrous: Heavy Melting Steel (HMS 1/2)",
                 "confidence": 0.962,
-                "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80"
+                "img": "/images/materials/steel-scrap-compacted.jpg"
             },
             {
                 "code": "RC-2026-PL-0209",
@@ -476,7 +476,7 @@ async def seed_database():
                 "ai_verified": True,
                 "ai_pred": "Batteries: NMC Black Mass (Refined Active Material)",
                 "confidence": 0.941,
-                "img": "https://images.unsplash.com/photo-1619869680376-7bc0932bb259?auto=format&fit=crop&w=1000&q=80"
+                "img": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=1000&q=80"
             },
             {
                 "code": "RC-2026-PA-0512",
@@ -526,7 +526,7 @@ async def seed_database():
                 "ai_verified": True,
                 "ai_pred": "Specialty: Titanium Grade 5 Aero Turnings",
                 "confidence": 0.975,
-                "img": "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80"
+                "img": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80"
             }
         ]
 

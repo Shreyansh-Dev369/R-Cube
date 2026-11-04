@@ -7,79 +7,92 @@ import {
   Sparkles, 
   ShieldCheck, 
   BarChart2, 
-  ArrowRight,
-  TrendingUp,
-  FileCheck2,
-  Factory
+  ArrowRight, 
+  TrendingUp, 
+  FileCheck2, 
+  Factory,
+  PlusCircle
 } from "lucide-react";
 
 export default function SuppliersPage() {
   return (
-    <div className="w-full min-h-screen py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto font-mono text-xs">
-      <div className="mb-12 pb-6 border-b border-white/10">
-        <span className="text-copper-400 font-semibold uppercase tracking-wider block mb-1">
-          For Industrial Generators & Recyclers
-        </span>
-        <h1 className="text-3xl sm:text-5xl font-bold font-sans text-white tracking-tight">
-          Monetize Industrial Surplus at Global Spot Value
+    <div className="w-full min-h-screen pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto font-mono text-xs text-[#191C1A]">
+      <div className="mb-12 pb-6 border-b border-[#D5CEC1]">
+        <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#FDF8F0] border border-[#C8785C]/30 rounded-full text-[#C8785C] font-mono text-[11px] font-bold uppercase tracking-wider mb-3">
+          <span>FOR INDUSTRIAL GENERATORS & RECYCLERS</span>
+        </div>
+        <h1 className="text-3xl sm:text-5xl font-extrabold font-display text-[#191C1A] tracking-tight uppercase leading-[0.96]">
+          Monetize Industrial Surplus <br className="hidden sm:inline" />
+          <span className="text-[#C8785C]">at Global Spot Value</span>
         </h1>
-        <p className="mt-3 text-white/60 font-sans text-sm max-w-2xl leading-relaxed">
+        <p className="mt-4 text-[#64665F] font-sans text-sm sm:text-base max-w-2xl leading-relaxed">
           Factories, ITADs, commercial dismantlers, and industrial warehouses: transform off-spec inventory, stamping off-cuts, and recyclable waste into audited revenue streams.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
-        <div className="p-6 bg-obsidian-900 border border-white/10 rounded-lg flex flex-col justify-between">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        <div className="p-8 bg-[#F8F5EE] border border-[#D5CEC1] rounded-[22px] shadow-warm flex flex-col justify-between hover:shadow-warm-md hover:border-[#C8785C] transition-all">
           <div>
-            <div className="w-10 h-10 rounded bg-white/5 border border-white/10 flex items-center justify-center text-copper-400 mb-4">
-              <DollarSign className="w-5 h-5" />
+            <div className="w-12 h-12 rounded-[14px] bg-[#FDF8F0] border border-[#C8785C]/30 flex items-center justify-center text-[#C8785C] mb-5">
+              <DollarSign className="w-6 h-6" />
             </div>
-            <h3 className="text-lg font-bold font-sans text-white mb-2">Instant Global Liquidity</h3>
-            <p className="text-white/70 font-sans text-xs leading-relaxed">
+            <h3 className="text-xl font-bold font-display uppercase text-[#191C1A] mb-3">Instant Global Liquidity</h3>
+            <p className="text-[#64665F] font-sans text-xs sm:text-sm leading-relaxed">
               Bypass local broker discounts. Access verified foundries, smelters, and converters across India, Southeast Asia, and Europe competing for your scrap.
             </p>
           </div>
-        </div>
-
-        <div className="p-6 bg-obsidian-900 border border-white/10 rounded-lg flex flex-col justify-between">
-          <div>
-            <div className="w-10 h-10 rounded bg-white/5 border border-white/10 flex items-center justify-center text-copper-400 mb-4">
-              <Sparkles className="w-5 h-5" />
-            </div>
-            <h3 className="text-lg font-bold font-sans text-white mb-2">AI-Assisted Listing Creation</h3>
-            <p className="text-white/70 font-sans text-xs leading-relaxed">
-              Take photos from the yard floor. Our computer vision engine identifies the alloy composition, grade, and form, drafting compliant listings in seconds.
-            </p>
+          <div className="mt-6 pt-4 border-t border-[#D5CEC1] text-[11px] font-mono text-[#C8785C] font-bold">
+            DIRECT FOUNDRY BIDS
           </div>
         </div>
 
-        <div className="p-6 bg-obsidian-900 border border-white/10 rounded-lg flex flex-col justify-between">
+        <div className="p-8 bg-[#F8F5EE] border border-[#D5CEC1] rounded-[22px] shadow-warm flex flex-col justify-between hover:shadow-warm-md hover:border-[#C8785C] transition-all">
           <div>
-            <div className="w-10 h-10 rounded bg-white/5 border border-white/10 flex items-center justify-center text-copper-400 mb-4">
-              <ShieldCheck className="w-5 h-5" />
+            <div className="w-12 h-12 rounded-[14px] bg-[#FDF8F0] border border-[#C8785C]/30 flex items-center justify-center text-[#C8785C] mb-5">
+              <Sparkles className="w-6 h-6" />
             </div>
-            <h3 className="text-lg font-bold font-sans text-white mb-2">Guaranteed Escrow Payout</h3>
-            <p className="text-white/70 font-sans text-xs leading-relaxed">
+            <h3 className="text-xl font-bold font-display uppercase text-[#191C1A] mb-3">AI-Assisted Listing Creation</h3>
+            <p className="text-[#64665F] font-sans text-xs sm:text-sm leading-relaxed">
+              Take photos from the yard floor. Our computer vision engine identifies the alloy composition, grade, and form, drafting compliant listings in seconds.
+            </p>
+          </div>
+          <div className="mt-6 pt-4 border-t border-[#D5CEC1] text-[11px] font-mono text-[#C8785C] font-bold">
+            AUTOMATED LOT GRADING
+          </div>
+        </div>
+
+        <div className="p-8 bg-[#F8F5EE] border border-[#D5CEC1] rounded-[22px] shadow-warm flex flex-col justify-between hover:shadow-warm-md hover:border-[#C8785C] transition-all">
+          <div>
+            <div className="w-12 h-12 rounded-[14px] bg-[#FDF8F0] border border-[#C8785C]/30 flex items-center justify-center text-[#C8785C] mb-5">
+              <ShieldCheck className="w-6 h-6" />
+            </div>
+            <h3 className="text-xl font-bold font-display uppercase text-[#191C1A] mb-3">Guaranteed Escrow Payout</h3>
+            <p className="text-[#64665F] font-sans text-xs sm:text-sm leading-relaxed">
               Never worry about buyer default or delayed checks. 100% of purchase funds are locked in escrow before trucks leave your facility gates.
             </p>
+          </div>
+          <div className="mt-6 pt-4 border-t border-[#D5CEC1] text-[11px] font-mono text-[#C8785C] font-bold">
+            ZERO NON-PAYMENT RISK
           </div>
         </div>
       </div>
 
-      <div className="p-10 bg-obsidian-900 border border-white/15 rounded-lg flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="p-10 bg-[#171A1B] text-white border border-[#303331] rounded-[22px] shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
         <div>
-          <h2 className="text-2xl font-bold font-sans text-white mb-1">
+          <span className="font-mono text-xs text-[#C8785C] uppercase tracking-wider block mb-1">SUPPLIER ONBOARDING</span>
+          <h2 className="text-2xl sm:text-3xl font-extrabold font-display uppercase text-white mb-2">
             Start Liquidating Certified Lots Today
           </h2>
-          <p className="text-white/60 font-sans text-sm">
-            Join 120+ manufacturing plants monetizing industrial surplus through R³.
+          <p className="text-white/70 font-sans text-sm max-w-xl">
+            Join 120+ manufacturing plants monetizing industrial surplus through the R³ global exchange network.
           </p>
         </div>
         <Link
           href="/register"
-          className="px-6 py-3 bg-copper-500 hover:bg-copper-400 text-white font-semibold rounded text-xs transition-colors shrink-0"
+          className="px-8 py-3.5 bg-[#C8785C] hover:bg-[#b5674c] text-white font-mono text-xs font-bold uppercase tracking-wider rounded-full transition-all shadow-lg hover:shadow-[#C8785C]/25 shrink-0 flex items-center gap-2"
         >
-          Create Supplier Account
+          <PlusCircle className="w-4 h-4" />
+          <span>Create Supplier Account</span>
         </Link>
       </div>
     </div>
